@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detail Tari</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<main class="container">
+  <a class="back" href="Home.html">Kembali</a>
+  <article class="detail">
+    <header class="detail__header">
+      <h1 id="title" class="detail__title">Judul</h1>
+      <p id="meta" class="detail__meta">Meta</p>
+    </header>
+    <div class="detail__hero">
+      <img id="heroImg">
+    </div>
+    <section id="content" class="detail__content"></section>
+  </article>
+</main>
+
+<script>
+  const data = {
+    batik: {
+      title: "Tari Batik",
+      meta: "",
+      img: "taribatik.jpeg",
+      content: `
+        <h2>Deskripsi</h2>
+        <p>Sejarah Tari Batik Pace
+Tari batik pace dari Jawa Timur ini terinspirasi dari kesukaan pendiri Kota Pacitan, 
+Tumenggung Setraketipa, yang sering minum sari buah pace saat mendirikan kota tersebut. 
+Legenda menyebutkan bahwa buah pace membuat tubuhnya kuat. Banyak warga percaya bahwa nama 
+Pacitan berasal dari “pace sak pengetan”, artinya tempat buah pace. Kepercayaan ini semakin 
+kuat dengan kisah pendiri Kota Pacitan yang tertulis dalam kitab Babad Ing Pacitan,Tari batik 
+pace dikatakan diciptakan oleh Anang, pendiri Sanggar Blarak Pacitan, untuk memperkenalkan 
+batik pace dan buah pace. Anang menggambarkan tari ini sebagai tari kontemporer yang 
+menampilkan gerakan yang indah. Nama batik pace dipilih karena banyaknya tanaman pace 
+di Pacitan</p>`
+    },
+    babalu: {
+      title: "Tari Babalu",
+      meta: "",
+      img: "babalu.jpg",
+      content: `
+        <h2>Deskripsi</h2>
+        <p>Tari Babalu memiliki makna aba-aba terlebih dahulu dan sebenarnya terkandung 
+          unsur tradisi kuntulan. Tari Babalu menceritakan tentang perjuangan prajurit di 
+          Kabupaten Batang yang dahulu berperan melawan penjajah melalui kesenian tari. 
+          Karena dengan kesenian tari, prajurit dapat mengelabui penjajah dengan cara menghibur, namun di sela tariannya terdapat gerakan silat. Gerakan silat tersebut merupakan jurus untuk melawan penjajah ketika sedang lengah yang ditandai dengan kode peluit.
+Pakaian tari Babalu dirancang menyerupai prajurit dan memiliki makna simbolis. Warna dasar 
+pakaian merah dan hitam melambangkan keberanian dan kesiapan para pejuang melawan penjajah. 
+Pakaian yang dipakai oleh penari Babalu terdiri dari baju, celana, rompi, rempek, topi, 
+kacamata hitam, dan selempang.Selain itu, penari juga memakai sabuk dan kaos kaki untuk 
+melengkapi penampilan. Kacamata hitam yang dikenakan penari Babalu tidak hanya berfungsi 
+sebagai aksesoris tetapi juga memiliki peran penting dalam komunikasi rahasia.
+Dengan menggunakan kacamata hitam, penari dapat memberikan kode tanpa diketahui oleh penjajah. 
+Pakaian tari Babalu juga diartikan sebagai penyamaran para penari agar dapat bergerak bebas 
+tanpa terdeteksi oleh penjajah.`
+    },
+    leak: {
+      title: "Tari Leak",
+      meta: "",
+      img: "leak.jpeg",
+      content: `
+        <h2>Deskripsi</h2>
+        <p>Sejarah Tari Leak dalam Budaya Bali
+Tari leak memiliki akar yang dalam di tradisi dan budaya Bali, terutama dalam kaitannya dengan dunia mistis dan spiritual. Tarian ini dipercaya sudah ada sejak zaman kuno, ketika masyarakat Bali mulai mengenal konsep roh dan kekuatan magis yang berinteraksi dengan kehidupan manusia.
+Tari leak menjadi simbol perlawanan terhadap roh-roh jahat dan energi negatif yang bisa mengganggu keseimbangan alam. Hubungannya dengan tokoh Calonarang—seorang perempuan yang memiliki ilmu hitam, dikenal akan amarah dan dendamnya—menambah dimensi mistis dari tarian ini, menjadikannya ritual sakral dalam berbagai upacara keagamaan di Bali.
+Kekuatan Magis di Balik Tari Leak
+Tari leak tidak hanya dipandang sebagai seni pertunjukan, tetapi juga sebagai medium untuk menghadirkan kekuatan magis. Masyarakat Bali percaya bahwa dalam setiap gerakan dan mantra yang dibawakan, ada kekuatan supranatural yang dapat mempengaruhi alam dan energi di sekitarnya.
+Para penari yang memainkan peran leak diyakini bisa dirasuki oleh roh-roh tertentu, memungkinkan mereka untuk berinteraksi dengan dunia gaib. Inilah yang menjadikannya memiliki daya tarik mistis yang kuat, serta peran penting dalam ritual-ritual pengusiran roh jahat di Bali.
+Ritual Mengusir Roh Jahat melalui Tari Leak
+Salah satu fungsi utama dari tarian itu adalah sebagai bagian dari ritual pengusiran roh jahat atau ngeleak. Dalam upacara ini, tarian dilakukan dengan tujuan mengusir energi negatif dan roh-roh jahat yang dianggap mengganggu keseimbangan spiritual suatu tempat.
+Tari leak sering kali diiringi oleh doa dan sesaji yang dipersembahkan kepada dewa-dewa dan roh leluhur, sebagai permohonan perlindungan. Gerakan tarian yang dinamis dan dramatis mencerminkan pertempuran antara kebaikan dan kejahatan, dengan harapan dapat mengembalikan keharmonisan di alam.
+`
+    },
+    kudalumping: {
+      title: "Tari Kuda Lumping",
+      meta: "",
+      img: "kudalumping.jpeg",
+      content: `
+        <h2>Deskripsi</h2>
+        <p>Tarian Kuda Lumping ini menggunakan kuda yang terbuat dari bambu atau bahan lainnya yang di anyam dan dipotong menyerupai bentuk kuda, dengan dihiasi rambut tiruan dari tali plastik atau sejenisnya yang di gelung atau di kepang. Anyaman kuda ini dihias dengan cat dan kain beraneka warna. Tarian kuda lumping biasanya hanya menampilkan adegan prajurit berkuda, akan tetapi beberapa penampilan kuda lumping juga menyuguhkan atraksi kesurupan, kekebalan, dan kekuatan magis, seperti atraksi memakan beling dan kekebalan tubuh terhadap deraan pecut. Jaran Kepang merupakan bagian dari pagelaran tari Reog. Meskipun tarian ini berasal dari Jawa, Indonesia, tarian ini juga diwariskan oleh kaum Jawa yang menetap di Sumatera Utara[4][5] dan di beberapa daerah di luar Indonesia seperti di Malaysia, Suriname, Hong Kong, Jepang , Singapura , Inggris , dan Amerika.
+Kuda lumping adalah seni tari yang dimainkan dengan properti berupa kuda tiruan, yang terbuat dari anyaman bambu atau bahan lainnya dengan dihiasi rambut tiruan dari tali plastik atau sejenisnya yang di gelung atau di kepang, sehingga pada masyarakat jawa sering disebut sebagai jaran kepang. Tidak satupun catatan sejarah mampu menjelaskan asal mula tarian ini, hanya riwayat verbal yang diturunkan dari satu generasi ke generasi berikutnya.
+Konon, tari kuda lumping adalah tari kesurupan. Ada pula versi yang menyebutkan, bahwa tari kuda lumping menggambarkan kisah seorang pasukan pemuda cantik bergelar Jathil penunggang kuda putih berambut emas, berekor emas, serta memiliki sayap emas yang membantu pertempuran kerajaan Bantarangin melawan pasukan penunggang babi hutan dari kerajaan lodaya pada serial legenda reog abad ke 11.
+Terlepas dari asal-usul dan nilai historisnya, tari kuda lumping merefleksikan semangat heroisme dan aspek kemiliteran sebuah pasukan berkuda atau kavaleri. Hal ini terlihat dari gerakan-gerakan ritmis, dinamis, dan agresif, melalui kibasan anyaman bambu, menirukan gerakan layaknya seekor kuda di tengah peperangan.
+Sering kali dalam pertunjukan tari kuda lumping, juga menampilkan atraksi yang mempertontonkan kekuatan supranatural berbau magis, seperti atraksi mengunyah kaca, menyayat lengan dengan golok, membakar diri, berjalan di atas pecahan kaca, dan lain-lain. Mungkin, atraksi ini merefleksikan kekuatan supranatural yang pada zaman dahulu berkembang di lingkungan Kerajaan Jawa, dan merupakan aspek non militer yang dipergunakan untuk melawan pasukan Belanda
+`
+    },
+    ronggeng: {
+      title: "Tari Ronggeng",
+      meta: "",
+      img: "ronggeng.jpeg",
+      content: `
+        <h2>Deskripsi</h2>
+        <p>Tari Ronggeng merupakan salah satu tarian yang berasal dari Jawa. 
+          Tari Ronggeng kerap disangkutpautkan dengan hal-hal mistis dan menyeramkan. 
+          Saat ritual tarian Ronggeng berlangsung, para penari dianggap tengah berinteraksi 
+          dengan dunia lain.  Kemudian, para pria yang ikut menari bersama mereka juga akan 
+          turut mengalami pengalaman supranatural. </p>
+<p>Asal-usul Tari Ronggeng 
+Di Jawa Barat, gadis penari yang menggerakkan badannya dan bernyanyi dalam pertunjukan 
+tarian tersebut disebut Ronggeng.  Konon, kata ronggeng berasal dari kata renggana yang 
+berarti perempuan pujaan dalam bahasa Sansekerta.  Kesenian Ronggeng ini sudah ada sejak 
+abad-abad yang lalu, di mana para penari perempuan dianggap sebagai lambang kesuburan dan 
+perantara bumi dengan dunia lain.  Para penari Ronggeng juga dianggap sebagai penjelmaan 
+Dewi Sri di dunia.  Setelah Islam masuk, tari Ronggeng lantas ditransformasi menjadi kesenian 
+non-religius. Namun, nuansa magisnya tetap melekat.  Awal mula kemunculan Tari Ronggeng 
+dilatarbelakangi dengan kisah seorang dewi bernama Dewi Siti Semboja yang ingin membalaskan 
+dendamnya karena kematian sang kekasih, Raden Anggalarang. Raden Anggalarang tewas karena 
+dibunuh oleh sekelompok perampok di bawah pimpinan Kasalamudra saat sedang melakukan perjalanan 
+pulang menuju Pananjung, Pangandaran. Dalam peristiwa perampokan tersebut, Dewi Siti Semboja berhasil melarikan diri dan bersembunyi di daerah kaki gunung Pangandaran. Karena tidak terima dengan kematian kekasihnya, Dewi Siti Semboja lantas menyamar sebagai penari ronggeng keliling bersama dengan dayang-dayangnya. Mereka mengelilingi daerah Pangandaran dari wilayah kerajaan hingga pelosok demi mencari pelaku dibalik tewasnya Raden Anggalarang. Bukti dari kisah terbentuknya Tari Ronggeng terlihat dari temuan seorang arkeolog berupa candi yang ada di Kampung Sukawening, Desa Sukajaya Pamarinca, Ciamis, tahun 1977. Di sekitar candi tersebut ditemukan kumpulan batu serta arca yang bentuknya mirip sebuah gong kecil yang dipercayai berhubungan dengan asal muasal Tari Ronggeng. Fungsi Tari Ronggeng Di masa lampau, penampilan Ronggeng tradisional di Jawa bertujuan untuk hiburan. Penari Ronggeng ikut dalam rombongan yang berjalan dari desa ke desa. Rombongan ini terdiri dari satu atau beberapa penari wanita profesional dan sekelompok musisi yang memainkan alat musik rebab dan gong. Selama tarian Ronggeng disuguhkan, para penari wanita diharapkan mengundang beberapa penonton laki-laki untuk menari bersama mereka. Bahkan, tidak sedikit juga penari Ronggeng wanita yang menari dengan gaya-gaya yang cukup eksotis. Akan tetapi, seiring berjalannya waktu dan berkembangnya zaman serta budaya, saat ini Tari Ronggeng sudah ditarikan dengan baik sebagaimana seharusnya.
+</p>
+      `
+    },
+    wayang: {
+      title: "Wayang",
+      meta: "",
+      img: "wayang.jpg",
+      content: `
+        <h2>Pengertian</h2>
+        <p>Pengertian wayang Kata wayang sebenarnya berasal dari bahasa Jawa, yang berarti bayangan. Jika dilihat dari arti filsafatnya, wayang merupakan bayangan atau cerminan dari sejumlah sifat yang dimiliki manusia, misalnya saja sifat murka, serakah, pelit, bijak, dan lain sebagainya. Secara umum, wayang diartikan sebagai boneka untuk meniru orang.
+Wayang dibuat dari pahatan kulit atau kayu, dan digunakan untuk menampilkan tokoh dalam sebuah pertunjukan drama tradisional. Pemain wayang dikenal dengan istilah dalang. Biasanya wayang diciptakan sesuai dengan watak, sifat, dan perilaku yang dimiliki oleh suatu tokoh.
+Asal usul kesenian wayang Asal-usul kesenian wayang hingga kini masih belum diketahui secara pasti. Para ahli memperkirakan bahwa wayang sudah ada dan berkembang sejak zaman kuno sekitar 1500 SM, jauh sebelum agama dan budaya dari luar masuk ke Indonesia. Namun, saat itu wayang masih dalam bentuk yang sederhana. Artinya, wayang yang kita lihat sekarang berbeda dengan wayang pada masa lalu. Baca juga: Jenis-Jenis Wayang Berdasarkan Bahan Pembuatannya Pertunjukan kesenian wayang ini merupakan sisa-sisa upacara keagamaan orang Jawa, yaitu sisa-sisa dari kepercayaan animism dan dinamisme yang melakukan pemujaan pada roh-roh nenek moyang. Untuk memuja roh nenek moyang itu, mereka mewujudkannya dalam bentuk gambar atau patung yang dipuja dan disebut ‘hyang’ atau ‘dahyang’. Orang bisa berhubungan dengan para hyang melalui seorang ‘syaman’ (dukun). Ritual pemujaan nenek moyang, hyang dan syaman inilah yang merupakan asal mula terjadinya pertunjukan wayang. Sang Hyang menjadi wayangnya, ritual kepercayaan itu menjadi jalan pentas dan syaman menjadi dalangnya. Sedangkan, ceritanya adalah petualangan dan pengalaman nenek moyang. Bahasa yang digunakan adalah Bahasa Jawa asli yang hingga sekarang masih dipakai. Baca juga: Apa Manfaat Wayang bagi Pengembangan Warisan Budaya? Fungsi seni wayang Berikut ini adalah fungsi dari seni wayang di antaranya: Sebagai wadah untuk melestarikan budaya daerah serta cerita-cerita tradisional Sebagai penggambaran antara dua kelompok yang berbeda yaitu kelompok dengan watak yang baik dan kelompok dengan watak buruk. Sebagai sarana untuk menanamkan jiwa sosial karena biasanya pagelaran wayang diadakan besar-besaran dan mengumpulkan banyak masyarakat. Sebagai media untuk hiburan rakyat Sebagai sarana pendidikan budi pekerti karena memberikan pesan-pesan dan amanat di dalam ceritanya.
+`
+    },
+
+    sinden: {
+      title: "Sinden",
+      meta: "",
+      img: "sinden.jpg",
+      content: `
+        <h2>Pengertian</h2>
+        <p>Sinden berasal dari kata "pasindhian" yang memiliki arti kaya akan tembang atau nyanyian (melantunkan lagu). Penyebutan nama sinden juga memiliki filosofi lain yaitu dari kata "sendu" dan "ing" atau nyelani (emosional) yang berarti menyayat.
+Selain berasal dari kata "pasindhian", sinden juga bisa disebut waranggana yang berarti "wara" yaitu perempuan dan "anggana" yaitu sendiri. Namun sinden tidak hanya menyanyi atau melantunkan tembang (lagu Jawa) sendiri, ia juga bisa melantunkan tembang secara berkelompok sesuai dengan kebutuhan pentas.
+Menjadi bagian penting dari pertunjukan wayang, fungsi sinden tidak hanya menjadi penyanyi dengan iringan musik gamelan. Sinden juga bisa menjadi penghibur saat adegan limbukan dan goro-goro, misal menari atau menjadi bahan lelucon dalang.
+Pada awal kemunculannya, posisi sinden saat pentas wayang berada di depan penari dan di belakang dalang serta pemain gender. Namun dalam perkembangan zaman, posisi sinden saat ini berubah menjadi di sebelah kanan dalang dan menghadap ke arah penonton.
+Perkembangan zaman yang terjadi pula membuat kemunculan sinden pria. Sinden pria ini memiliki suara merdu seperti wanita, namun tetap dengan dandanan laki-laki.
+Kehadiran seorang sinden tak bisa lepas dengan iringan musik Jawa. Hal tersebut muncul sejak zaman kerajaan yang pembuatan alat-alat musik Jawa berasal dari hasil bumi seperti gamelan, seruling, gong, genong, dan lain-lain.`
+    },
+
+    keroncong: {
+      title: "Keroncong",
+      meta: "",
+      img: "keroncong.jpg",
+      content: `
+        <h2>Pengertian</h2>
+        <p>musik keroncong adalah jenis musik khas Indonesia yang menggunakan instrumen musik dawai, flute, dan vokal. Ada yang berpendapat bahwa musik keroncong berasal dari peninggalan bangsa Portugis di Indonesia. 
+Keroncong berawal dari musik yang dibawa pedagang dan pelaut Portugis saat pertama kali mereka tiba di Nusantara mulai abad ke 16 M (tahun 1500an). Musik keroncong ini dikembangkan dari musik ini, terutama terlihat dari pengaruh ukulele dan gitar yang berasal dari alat musik Portugis yang disebut braquinha. Awalnya musik ini dimainkan oleh kalangan bawah, seperti para budak dan buruh yang bekerja pada orang Portugis. 
+Perkembangan keroncong ini bisa terlihat dari pusat keroncong di wilayah Tugu, Jakarta. Penduduk wilayah ini dulunya kebanyakan adalah orang Mardijker, yaitu keturunan budak Portugis yang banyak mengadaptasi budaya Portugis. Keroncong Tugu menjadi jenis keroncong yang sangat populer pada masa penjajahan. Lama kelamaan musik keroncong kaum kalangan atas seperti para penjajah Belanda dan orang Indo (campuran Belanda dan Indonesia).
+Dalam buku Seni dan Budaya, dijelaskan juga bahwa musik keroncong kemungkinan berasal dari perhiasan kaum wanita yang berbunyi. Kaum wanita Indonesia sangat gemar menggunakan asesoris misalnya gelag dan kalung. 
+Ketika pemakai bergerak  maka kalung dan gelang tersebut akan bergerak menimbulkan bunyi crong crong. Sehingga bunyi tersebut di sebut bunyi keroncong. Kemudian bunyi tersebut di tiru menggunakan alat musik ukulele dan chak.`
+    },
+
+     angklung: {
+      title: "Angklung",
+      meta: "",
+      img: "angklung.jpeg",
+      content: `
+        <h2>Pengertian</h2>
+        <p>Angklung berasal dari bahasa Sunda angkleung-angkleungan yaitu gerakan pemain angklung dan membentuk suara klung yang dihasilkannya. Secara etimologis angklung berasal dari kata “angka” yang berarti nada dan “lung” yang berarti pecah. Jadi, angklung merujuk pada nada yang pecah atau tidak lengkap.
+Bentuk angklung terdiri dari dua atau lebih batang bambu dalam berbagai ukuran sesuai dengan kebutuhan tinggi rendahnya nada yang dibentuk menyerupai alat musik calung. Menurut Dr. Groneman, Angklung telah ada di Nusantara, bahkan sebelum era Hindu. Menurut Jaap Kunst dalam bukunya Music in Java, selain di Jawa Barat, Angklung juga bisa ditemui di daerah Sumatra Selatan dan Kalimantan. Di luar itu, masyarakat Lampung, Jawa Timur dan Jawa Tengah juga mengenal alat musik tersebut.
+Di lingkungan Kerajaan Sunda (abad ke 12 – abad ke16) , Angklung dimainkan sebagai bentuk pemujaan terhadap Nyai Sri Pohaci sebagai lambang Dewi Sri (dewi padi/dewi kesuburan), Selain itu, konon Angklung juga merupakan alat musik yang dimainkan sebagai pemacu semangat dalam peperangan, sebagaimana yang diceritakan dalam Kidung Sunda.
+Dua tokoh yang berperan dalam perkembangan Angklung di Jawa Barat adalah Daeng Soetigna sebagai Bapak Angklung Diatonis Kromatis dan Udjo Ngalagena yang mengembangkan teknik permainan berdasarkan laras-laras pelog dan salendro.
+Pada tahun 1938, Daeng Soetigna, menciptakan angklung dengan tangga nada diatonis. Angklung inovasi Daeng Sutigna tersebut berbeda dengan angklung pada umumnya yang berdasarkan tangga nada tradisional pelog atau salendro. Inovasi inilah yang kemudian membuat Angklung dengan leluasa bisa dimainkan harmonis bersama alat-alat musik Barat, bahkan bisa disajikan dalam bentuk orkestra. Sejak saat itu, Angklung semakin populer, hingga akhirnya PBB, melalui UNESCO, pada November 2010, mengakuinya sebagai warisan dunia yang harus dilestarikan.
+Setelah Daeng Soetigna, salah seorang muridnya, Udjo Ngalagena, meneruskan usaha Sang Guru mempopulerkan Angklung temuannya, dengan jalan mendirikan “Saung Angklung” di daerah Bandung. Hingga hari ini, tempat yang kemudian dikenal sebagai “Saung Angklung Udjo” tersebut masih menjadi pusat kreativitas yang berkenaan dengan Angklung.`
+    },
+
+    batikrifaiyah: {
+      title: "Batik Rifaiyah",
+        meta: "",
+      img: "batik rifaiyah.jpeg",
+      content: `
+        <h2>Pengertian</h2>
+        <p>Batik Rifaiyah adalah salah satu jenis batik khas Indonesia yang berasal 
+          dari daerah Batang, Jawa Tengah. Batik ini memiliki nilai sejarah dan budaya 
+          yang erat kaitannya dengan ajaran Islam, khususnya komunitas pengikut ajaran 
+          Syekh Ahmad Rifai, seorang ulama besar pada abad ke-19. Batik Rifaiyah mencerminkan 
+          perpaduan antara seni, tradisi, dan spiritualitas, dengan ciri khas yang membedakannya dari jenis batik lainnya.
+    Sejarah Batik Rifaiyah
+    Asal Usul
+        Batik Rifaiyah berkembang di kalangan masyarakat Batang yang mengikuti ajaran Syekh Ahmad Rifa’i.
+        Syekh Ahmad Rifai dikenal sebagai tokoh pembaharu Islam yang mengajarkan pemurnian ajaran Islam dan kemandirian umat.
+    Larangan Gambar Makhluk Bernyawa
+        Mengacu pada ajaran Islam yang dianut pengikut Rifaiyah, batik ini tidak menggunakan gambar makhluk bernyawa seperti manusia atau hewan.
+        Sebagai gantinya, motif batik Rifaiyah banyak terinspirasi dari tumbuhan, pola geometris, dan simbol alam lainnya.
+`
+    }
+  };
+
+  const params = new URLSearchParams(window.location.search);
+const id = params.get("id");
+const item = data[id];
+
+if (!item) {
+  document.title = "Data tidak ditemukan";
+  document.getElementById("title").textContent = "Data tidak ditemukan";
+  document.getElementById("meta").textContent = "Konten tidak tersedia";
+  document.getElementById("heroImg").style.display = "none";
+  document.getElementById("content").innerHTML = `
+    <p>Detail belum tersedia.</p>
+    <p><a href="Home.html">← Kembali ke Home</a></p>
+  `;
+} else {
+  document.title = item.title;
+  document.getElementById("title").textContent = item.title;
+  document.getElementById("meta").textContent = item.meta;
+
+  const img = document.getElementById("heroImg");
+  img.src = item.img;
+  img.alt = item.title;
+
+  document.getElementById("content").innerHTML = item.content;
+}
+</script>
+</body>
+</html>

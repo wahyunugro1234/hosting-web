@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kesenian</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">BATANG CULTURE</div>
+        <nav>
+    <a href="Home.html">Home</a>
+    <a href="Event.html">Event</a>
+    <a href="Visit.html">Visit</a>
+    <a href="About.html">About</a>
+        </nav>
+    </header>
+
+  <main class="container">
+    <p class="lead">
+      Temukan informasi lokasi, jam kunjungan, dan tips perjalanan untuk menikmati budaya di Kabupaten Batang.
+    </p>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Lokasi</h2>
+        <p style="margin:0 0 10px;line-height:1.6">
+          Silakan ubah embed peta sesuai lokasi yang kamu inginkan.
+        </p>
+
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=Alun-Alun%20Batang&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h2>Info Kunjungan</h2>
+        <ul class="list">
+          <li><b>Alamat:</b> Kabupaten Batang, Jawa Tengah</li>
+          <li><b>Jam:</b> 08.00 – 15.00 WIB</li>
+          <li><b>Tiket:</b> Rp10.000</li>
+          <li><b>Kontak:</b> 082215295400</li>
+          <li><b>Catatan:</b> Datang pagi agar tidak terlalu ramai.</li>
+        </ul>
+
+      </aside>
+    </section>
+
+    <section class="mission">
+          <div class="mission-box">
+
+      <ul class="list">
+        <h2>Tips Perjalanan</h2>
+        <li>Gunakan kendaraan pribadi / transportasi umum menuju pusat kota Batang.</li>
+        <li>Bawa air minum dan topi jika cuaca terik.</li>
+        <li>Hormati aturan setempat dan jaga kebersihan area.</li>
+        <li>Jika ada pertunjukan seni, cek jadwal acara terlebih dulu.</li>
+      </ul>
+      </div>
+    </section>
+
+  </main>
+
+   <div class="top" onclick="goToTop()">↑</div>
+    <script>
+    const goToTop = () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+</script>
+  <footer class="footer">
+     2025 Batang Culture 
+  </footer>
+</body>
+</html>
